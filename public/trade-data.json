@@ -56727,11 +56727,11 @@
   {
     "date": "2026-12-05",
     "ts": "2026-12-05T09:30:00+08:00",
-    "runTs": "2026-12-05T00:28:06.428+08:00",
+    "runTs": "2026-12-05T00:33:47.823+08:00",
     "fx": {
-      "usdCny": 6.66327333,
-      "usdBrl": 5.67873003,
-      "brlCny": 1.17355105,
+      "usdCny": 6.66454083,
+      "usdBrl": 5.67465597,
+      "brlCny": 1.17303987,
       "sources": {
         "spot": "https://www.xe.com/zh-cn/currencyconverter/",
         "mid": "chinamoney.com.cn (ccpr.json)"
