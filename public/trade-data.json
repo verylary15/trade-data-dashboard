@@ -56617,7 +56617,7 @@
   {
     "date": "2026-12-04",
     "ts": "2026-12-04T09:30:00+08:00",
-    "runTs": "2026-12-04T10:14:33.023+08:00",
+    "runTs": "2026-12-04T10:21:52.702+08:00",
     "fx": {
       "usdCny": 6.66222782,
       "usdBrl": 5.65141945,
@@ -56630,22 +56630,22 @@
     },
     "commodities": {
       "au9999": {
-        "value": 2026,
+        "value": null,
         "unit": "CNY/g",
         "source": "https://hq.smm.cn/h5/precious-metals-price"
       },
       "ag9999": {
-        "value": 2,
+        "value": 201102250524,
         "unit": "CNY/kg",
         "source": "https://hq.smm.cn/h5/precious-metals-price"
       },
       "copper1": {
-        "value": 100710,
+        "value": 100460,
         "unit": "CNY/t",
         "source": "https://m.ccmn.cn/"
       },
       "alA00": {
-        "value": 22430,
+        "value": 22410,
         "unit": "CNY/t",
         "source": "https://m.ccmn.cn/"
       },
@@ -56690,7 +56690,7 @@
         "source": "https://m1.100ppi.com/vane/1250-%E7%93%A6%E6%A5%9E%E5%8E%9F%E7%BA%B8.html"
       },
       "zn0": {
-        "value": 24070,
+        "value": 24250,
         "unit": "CNY/t",
         "source": "https://m.ccmn.cn/"
       },
@@ -56710,6 +56710,7 @@
       "usdCnyMid": null,
       "commodities": null,
       "commoditiesDetailed": {
+        "au9999": "parse_failed (au/ag)",
         "ironOre62": "parse_failed (iron ore)",
         "wti": "parse_failed (oil)",
         "brent": "parse_failed (oil)",
