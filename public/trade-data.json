@@ -58144,11 +58144,11 @@
   {
     "date": "2026-12-12",
     "ts": "2026-12-12T09:30:00+08:00",
-    "runTs": "2026-12-12T00:55:36.706+08:00",
+    "runTs": "2026-12-12T08:52:22.997+08:00",
     "fx": {
-      "usdCny": 6.6819266,
+      "usdCny": 6.6813103,
       "usdBrl": 5.73601704,
-      "brlCny": 1.16529285,
+      "brlCny": 1.16281287,
       "sources": {
         "spot": "https://www.xe.com/zh-cn/currencyconverter/",
         "mid": "chinamoney.com.cn (ccpr.json)"
