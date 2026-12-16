@@ -58907,16 +58907,16 @@
   {
     "date": "2026-12-16",
     "ts": "2026-12-16T09:30:00+08:00",
-    "runTs": "2026-12-16T04:43:47.645+08:00",
+    "runTs": "2026-12-16T11:15:32.842+08:00",
     "fx": {
-      "usdCny": 6.69849117,
-      "usdBrl": 5.77609493,
-      "brlCny": 1.15968269,
+      "usdCny": 6.70104704,
+      "usdBrl": 5.78234253,
+      "brlCny": 1.15906691,
       "sources": {
         "spot": "https://www.xe.com/zh-cn/currencyconverter/",
         "mid": "chinamoney.com.cn (ccpr.json)"
       },
-      "usdCnyMid": 6.7066
+      "usdCnyMid": 6.7061
     },
     "commodities": {
       "au9999": {
@@ -58930,12 +58930,12 @@
         "source": "https://hq.smm.cn/h5/precious-metals-price"
       },
       "copper1": {
-        "value": 92700,
+        "value": 93950,
         "unit": "CNY/t",
         "source": "https://m.ccmn.cn/"
       },
       "alA00": {
-        "value": 19950,
+        "value": 19850,
         "unit": "CNY/t",
         "source": "https://m.ccmn.cn/"
       },
@@ -58980,7 +58980,7 @@
         "source": "https://m1.100ppi.com/vane/1250-%E7%93%A6%E6%A5%9E%E5%8E%9F%E7%BA%B8.html"
       },
       "zn0": {
-        "value": 23270,
+        "value": 23160,
         "unit": "CNY/t",
         "source": "https://m.ccmn.cn/"
       },
