@@ -59343,11 +59343,11 @@
   {
     "date": "2026-12-18",
     "ts": "2026-12-18T16:00:00+08:00",
-    "runTs": "2026-12-18T14:54:26.784+08:00",
+    "runTs": "2026-12-18T14:58:39.999+08:00",
     "fx": {
       "usdCny": 6.70634965,
       "usdBrl": 5.66717082,
-      "brlCny": 1.18313936,
+      "brlCny": 1.18376649,
       "sources": {
         "spot": "https://www.xe.com/zh-cn/currencyconverter/",
         "mid": "chinamoney.com.cn (ccpr.json)"
