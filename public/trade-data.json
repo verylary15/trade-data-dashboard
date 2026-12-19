@@ -59452,11 +59452,11 @@
   {
     "date": "2026-12-19",
     "ts": "2026-12-19T16:00:00+08:00",
-    "runTs": "2026-12-19T14:45:41.648+08:00",
+    "runTs": "2026-12-19T21:39:19.659+08:00",
     "fx": {
-      "usdCny": 6.70525496,
-      "usdBrl": 5.66974144,
-      "brlCny": 1.18253882,
+      "usdCny": 6.70569587,
+      "usdBrl": 5.67759701,
+      "brlCny": 1.18107937,
       "sources": {
         "spot": "https://www.xe.com/zh-cn/currencyconverter/",
         "mid": "chinamoney.com.cn (ccpr.json)"
