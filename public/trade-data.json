@@ -60106,11 +60106,11 @@
   {
     "date": "2026-12-24",
     "ts": "2026-12-24T16:00:00+08:00",
-    "runTs": "2026-12-24T15:43:35.122+08:00",
+    "runTs": "2026-12-24T23:09:27.857+08:00",
     "fx": {
-      "usdCny": 6.70524051,
-      "usdBrl": 5.6466034,
-      "brlCny": 1.1875207,
+      "usdCny": 6.68165817,
+      "usdBrl": 5.64619369,
+      "brlCny": 1.18317862,
       "sources": {
         "spot": "https://www.xe.com/zh-cn/currencyconverter/",
         "mid": "chinamoney.com.cn (ccpr.json)"
