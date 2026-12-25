@@ -60215,11 +60215,11 @@
   {
     "date": "2026-12-25",
     "ts": "2026-12-25T16:00:00+08:00",
-    "runTs": "2026-12-25T15:55:33.557+08:00",
+    "runTs": "2026-12-25T23:16:33.002+08:00",
     "fx": {
-      "usdCny": 6.69241867,
-      "usdBrl": 5.64937689,
-      "brlCny": 1.18277477,
+      "usdCny": 6.6841781,
+      "usdBrl": 5.64927542,
+      "brlCny": 1.18283118,
       "sources": {
         "spot": "https://www.xe.com/zh-cn/currencyconverter/",
         "mid": "chinamoney.com.cn (ccpr.json)"
