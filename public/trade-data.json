@@ -60324,7 +60324,7 @@
   {
     "date": "2026-12-26",
     "ts": "2026-12-26T16:00:00+08:00",
-    "runTs": "2026-12-26T15:32:18.968+08:00",
+    "runTs": "2026-12-26T15:38:32.184+08:00",
     "fx": {
       "usdCny": 6.68405692,
       "usdBrl": 5.64670102,
@@ -60356,21 +60356,6 @@
         "unit": "CNY/t",
         "source": "https://m.ccmn.cn/"
       },
-      "ironOre62": {
-        "value": null,
-        "unit": "CNY/t",
-        "source": "https://www.100ppi.com/vane/detail-961.html"
-      },
-      "wti": {
-        "value": null,
-        "unit": "USD/bbl",
-        "source": "https://www.100ppi.com/crudeoil/"
-      },
-      "brent": {
-        "value": null,
-        "unit": "USD/bbl",
-        "source": "https://www.100ppi.com/crudeoil/"
-      },
       "pp": {
         "value": null,
         "unit": "CNY/t",
@@ -60391,16 +60376,6 @@
         "unit": "CNY/t",
         "source": "https://www.100ppi.com/vane/detail-1162.html"
       },
-      "corrugated": {
-        "value": null,
-        "unit": "CNY/t",
-        "source": "https://m1.100ppi.com/vane/1250-%E7%93%A6%E6%A5%9E%E5%8E%9F%E7%BA%B8.html"
-      },
-      "zn0": {
-        "value": 24360,
-        "unit": "CNY/t",
-        "source": "https://m.ccmn.cn/"
-      },
       "rebar": {
         "value": null,
         "unit": "CNY/t",
@@ -60417,14 +60392,14 @@
       "usdCnyMid": null,
       "commodities": null,
       "commoditiesDetailed": {
-        "ironOre62": "parse_failed (iron ore)",
-        "wti": "parse_failed (oil)",
-        "brent": "parse_failed (oil)",
+        "subtask:iron ore": "fetch failed",
+        "subtask:oil": "fetch failed",
         "ppRaffia": "parse_failed (chem)",
         "absGeneral": "parse_failed (chem)",
         "pvcSG5": "parse_failed (chem)",
         "lithiumCarbonate": "parse_failed (chem)",
-        "corrugatedPaper": "parse_failed (paper)",
+        "subtask:paper": "fetch failed",
+        "subtask:zinc": "fetch failed",
         "rebarHRB400": "parse_failed (steel)",
         "hrc": "parse_failed (steel)"
       }
