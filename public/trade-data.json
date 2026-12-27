@@ -60433,11 +60433,11 @@
   {
     "date": "2026-12-27",
     "ts": "2026-12-27T16:00:00+08:00",
-    "runTs": "2026-12-27T15:37:09.023+08:00",
+    "runTs": "2026-12-27T22:53:47.987+08:00",
     "fx": {
-      "usdCny": 6.68214946,
-      "usdBrl": 5.65184794,
-      "brlCny": 1.18236624,
+      "usdCny": 6.68177454,
+      "usdBrl": 5.65012401,
+      "brlCny": 1.18266009,
       "sources": {
         "spot": "https://www.xe.com/zh-cn/currencyconverter/",
         "mid": "chinamoney.com.cn (ccpr.json)"
