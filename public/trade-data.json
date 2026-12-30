@@ -60978,13 +60978,13 @@
   {
     "date": "2026-12-30",
     "ts": "2026-12-30T16:00:00+08:00",
-    "runTs": "2026-12-30T16:11:49.944+08:00",
+    "runTs": "2026-12-30T16:19:21.177+08:00",
     "fx": {
-      "usdCny": null,
-      "usdBrl": null,
-      "brlCny": null,
+      "usdCny": 6.66305546,
+      "usdBrl": 5.67403663,
+      "brlCny": 1.17668691,
       "sources": {
-        "spot": "xe.com",
+        "spot": "https://www.xe.com/zh-cn/currencyconverter/",
         "mid": "chinamoney.com.cn (ccpr.json)"
       },
       "usdCnyMid": 6.6998
@@ -61067,7 +61067,7 @@
       }
     },
     "errors": {
-      "fxSpot": "HTTP 403 for https://www.xe.com/zh-cn/currencyconverter/convert/?Amount=1&From=USD&To=CNY",
+      "fxSpot": null,
       "usdCnyMid": null,
       "commodities": null,
       "commoditiesDetailed": {
