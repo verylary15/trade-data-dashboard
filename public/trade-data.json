@@ -61087,11 +61087,11 @@
   {
     "date": "2026-12-31",
     "ts": "2026-12-31T16:00:00+08:00",
-    "runTs": "2026-12-31T16:22:12.543+08:00",
+    "runTs": "2026-12-31T23:49:01.143+08:00",
     "fx": {
-      "usdCny": 6.66627169,
-      "usdBrl": 5.71802668,
-      "brlCny": 1.16543672,
+      "usdCny": 6.66651695,
+      "usdBrl": 5.71713234,
+      "brlCny": 1.1645243,
       "sources": {
         "spot": "https://www.xe.com/zh-cn/currencyconverter/",
         "mid": "chinamoney.com.cn (ccpr.json)"
