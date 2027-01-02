@@ -61414,11 +61414,11 @@
   {
     "date": "2027-01-02",
     "ts": "2027-01-02T16:00:00+08:00",
-    "runTs": "2027-01-02T16:09:04.563+08:00",
+    "runTs": "2027-01-02T22:53:05.310+08:00",
     "fx": {
       "usdCny": 6.66625503,
-      "usdBrl": 5.71356908,
-      "brlCny": 1.16682072,
+      "usdBrl": 5.71280678,
+      "brlCny": 1.16684125,
       "sources": {
         "spot": "https://www.xe.com/zh-cn/currencyconverter/",
         "mid": "chinamoney.com.cn (ccpr.json)"
